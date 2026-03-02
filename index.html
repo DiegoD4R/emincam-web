@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Reclutamiento - Empresa Minera Camacho "EMINCAM" CÍA. LTDA.</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #003366, #0066cc, #3399ff);
+      margin: 0;
+      padding: 0;
+      color: #fff;
+    }
+    .container {
+      width: 50%;
+      margin: auto;
+      background: rgba(255, 255, 255, 0.95);
+      color: #000;
+      padding: 20px;
+      margin-top: 30px;
+      border-radius: 8px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.3);
+    }
+    h1 {
+      text-align: center;
+      color: #003366;
+      font-size: 1.5em;
+    }
+    p.mensaje {
+      text-align: center;
+      font-style: italic;
+      font-weight: bold;
+      color: #0066cc;
+      margin-bottom: 20px;
+    }
+    label {
+      display: block;
+      margin-top: 10px;
+      font-weight: bold;
+      color: #003366;
+    }
+    input, select {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border: 1px solid #0066cc;
+      border-radius: 4px;
+      font-size: 1em;
+    }
+    button {
+      margin-top: 15px;
+      padding: 12px;
+      background: #0066cc;
+      color: #fff;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      font-weight: bold;
+      width: 100%;
+      font-size: 1em;
+    }
+    button:hover {
+      background: #003366;
+    }
+    a {
+      display: block;
+      text-align: center;
+      margin-top: 20px;
+      color: #003366;
+      font-weight: bold;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+
+    /* 📱 Responsive */
+    @media (max-width: 768px) {
+      .container {
+        width: 90%;
+        padding: 15px;
+      }
+      h1 {
+        font-size: 1.2em;
+      }
+      input, select, button {
+        font-size: 0.9em;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Reclutamiento - Empresa Minera Camacho "EMINCAM" CÍA. LTDA.</h1>
+
+    <!-- Mensaje motivador -->
+    <p class="mensaje">"El trabajo no sólo enriquece, también ennoblece. Ven y forma parte de nuestra empresa"</p>
+
+    <form action="mailto:diegorogeld4r@gmail.com" method="post" enctype="multipart/form-data">
+      <label for="cedula">Número de Cédula:</label>
+      <input type="text" id="cedula" name="cedula" pattern="[0-9]{10}" required>
+
+      <label for="vacante">Vacante:</label>
+      <select id="vacante" name="vacante" required>
+        <option value="">Seleccione una opción</option>
+        <option>Trabajador de Campo</option>
+        <option>Jefe de Perforación</option>
+        <option>Ayudante de Perforación</option>
+        <option>Enmaderador</option>
+        <option>Rielero</option>
+        <option>Mecánico</option>
+        <option>Pasante de Ingeniería</option>
+      </select>
+
+      <label for="cv">Adjuntar CV:</label>
+      <input type="file" id="cv" name="cv" accept=".pdf,.doc,.docx" required>
+
+      <button type="submit">Enviar Postulación</button>
+    </form>
+
+    <!-- Link público -->
+    <a href="https://www.emincam.com" target="_blank">Visita nuestra página pública</a>
+  </div>
+</body>
+</html>
